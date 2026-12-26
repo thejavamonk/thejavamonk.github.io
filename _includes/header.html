@@ -1,18 +1,13 @@
-<nav class="site-nav" aria-label="Main navigation">
-  <ul>
-    {% for link in site.links %}
-      <li>
-          <a href="{{ site.baseurl }}{{ link.url }}">{{ link.title }}</a>
-      </li>
-    {% endfor %}
-  </ul>
-
-</nav>
-
 <header class="site-header gradient-bar">
-  {% comment %} The site name is the main heading on the home page only. {% endcomment %}
-  {% if page.url == '/' %}{% assign title_tag = 'h1' %}{% else %}{% assign title_tag = 'p' %}{% endif %}
-  <{{ title_tag }} class="site-title mega">
-    <a href="{{ site.baseurl }}/">@thejavamonk</a>
-  </{{ title_tag }}>
+  <div class="wrapper site-header-inner">
+    <a class="site-title" href="{{ site.baseurl }}/">@thejavamonk</a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        {% for link in site.links %}
+        <li><a href="{{ site.baseurl }}{{ link.url }}">{{ link.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
 </header>

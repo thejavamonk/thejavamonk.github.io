@@ -2,29 +2,58 @@
 layout: default
 ---
 <div class="home">
- <!-- section for featured articles-->
-    <section class="site-section site-section-last">
-        <div class="wrapper">
-            <h2 class="section-title">latest articles</h2>
-            <ul class="post-list post-list-home">
-                {% for post in site.categories['blog'] limit:2 %}
-                <li class="post">
-                    {% include post.html %}
-                </li>
-                {% endfor %}
-            </ul>
+  <!-- Introduction -->
+  <section class="site-section intro">
+    <div class="wrapper">
+      <div class="intro-panel">
+        <div class="intro-main">
+          <h1 class="intro-title">Hi, I'm Praveen Kumar</h1>
+          <p class="intro-text">
+            I'm a Senior Technical Lead with over 13 years of experience building distributed systems in Java and Spring.
+            I also work on applied AI, including retrieval-augmented generation (RAG) and LLM agents.
+          </p>
+          <ul class="intro-links">
+            <li><a class="intro-link-primary" href="{{ '/about/' | relative_url }}">About me</a></li>
+            <li><a href="{{ '/resources/PraveenKumar.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Resume (PDF)</a></li>
+            <li><a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
         </div>
-    </section>
+        <dl class="intro-skills">
+          <dt>Backend</dt>
+          <dd>Java, Spring, Micronaut, Hibernate</dd>
+          <dt>APIs</dt>
+          <dd>REST, GraphQL, Netflix DGS</dd>
+          <dt>Applied AI</dt>
+          <dd>RAG, LLM agents, LangChain, LangGraph</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
 
- <!-- section for featured projects-->
-<section class="site-section site-section-last">  
-  <div class="wrapper"> 
+  <!-- Featured projects -->
+  <section class="site-section site-section-last">
+    <div class="wrapper">
       <h2 class="section-title">my projects</h2>
-        <ul class="project-list">
-          {% for project in site.categories['project'] limit:3 %} 
-          {% include project.html %}
-          {% endfor %}
-        </ul>
-  </div>
- </section>
+      <ul class="project-list">
+        {% for project in site.categories['project'] limit:3 %}
+        {% include project.html %}
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Latest articles -->
+  <section class="site-section site-section-last">
+    <div class="wrapper">
+      <h2 class="section-title">latest articles</h2>
+      <ul class="post-list post-list-home">
+        {% for post in site.categories['blog'] limit:2 %}
+        <li class="post">
+          {% include post.html %}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
 </div>

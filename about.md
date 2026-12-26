@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About
+description: "Praveen Kumar is a Senior Technical Lead with over 13 years of experience in Java, Spring, Micronaut and GraphQL, and a Master's in Data Science and Machine Learning."
 permalink: /about/
 ---
 

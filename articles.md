@@ -1,6 +1,7 @@
 ---
 layout: page
 title: List of Articles
+description: "Articles and cheat sheets for developers by Praveen Kumar, including quick references for everyday Git and Unix/Linux commands."
 permalink: /articles/
 wide: true
 pagination:

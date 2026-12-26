@@ -1,6 +1,7 @@
 ---
 layout: default
 title: All Projects
+description: "Research projects by Praveen Kumar on improving mathematical reasoning in large language models, using retrieval-augmented generation (RAG) and multi-agent collaboration."
 permalink: /projects/
 ---
 
