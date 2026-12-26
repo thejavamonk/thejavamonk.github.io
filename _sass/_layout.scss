@@ -46,7 +46,7 @@
 .site-title a {
     color: $brand-dark;
     font-weight: 700;
-    font-size: 1.8em;
+    font-size: $site-title-font-size;
     transition: color 0.3s ease;
 
     &:hover {
@@ -233,10 +233,6 @@
         padding: $spacing-unit 0 math.div($spacing-unit, 1.5);
     }
 
-    .site-title a {
-        font-size: 1.5em;
-    }
-
     .site-nav li {
         font-size: 0.95em;
         margin: 0 math.div($spacing-unit, 2);
@@ -260,10 +256,6 @@
 @include media-query($on-palm) {
     .site-header {
         padding: $spacing-unit * 0.75 0 $spacing-unit * 0.5;
-    }
-
-    .site-title a {
-        font-size: 1.3em;
     }
 
     .site-nav {
