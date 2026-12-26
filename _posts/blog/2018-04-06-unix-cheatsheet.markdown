@@ -4,6 +4,7 @@ title:  "Unix Commands Cheatsheet for Developers"
 date:   2018-04-06
 categories: blog
 tags: unix linux bash shell
+toc: true
 ---
 
 A comprehensive cheatsheet of commonly used Unix/Linux commands for developers. This guide covers essential commands for daily development tasks.

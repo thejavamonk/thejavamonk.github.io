@@ -5,9 +5,9 @@ layout: default
  <!-- section for featured articles-->
     <section class="site-section site-section-last">
         <div class="wrapper">
-            <h1>latest articles</h1>
+            <h2 class="section-title">latest articles</h2>
             <ul class="post-list post-list-home">
-                {% for post in site.categories['blog'] reversed limit:2 %}
+                {% for post in site.categories['blog'] limit:2 %}
                 <li class="post">
                     {% include post.html %}
                 </li>
@@ -19,7 +19,7 @@ layout: default
  <!-- section for featured projects-->
 <section class="site-section site-section-last">  
   <div class="wrapper"> 
-      <h1>my projects</h1>
+      <h2 class="section-title">my projects</h2>
         <ul class="project-list">
           {% for project in site.categories['project'] limit:3 %} 
           {% include project.html %}

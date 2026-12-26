@@ -89,7 +89,7 @@
 
         &:hover {
             border: none;
-            box-shadow: 0 4px 12px rgba(49, 130, 206, 0.4);
+            box-shadow: 0 4px 12px rgba(43, 108, 176, 0.4);
             transform: translateX(4px);
         }
     }
@@ -141,6 +141,7 @@
     margin-bottom: $spacing-unit;
 
     h1 {
+        font-size: $post-title-font-size;
         text-align: left;
         margin: 0;
     }
@@ -170,6 +171,10 @@
         margin: $spacing-unit * 1.5 0 $spacing-unit 0;
         text-align: left;
     }
+
+    > h2 { font-size: $post-h2-font-size; }
+    > h3 { font-size: $post-h3-font-size; }
+    > h4 { font-size: $post-h4-font-size; }
 
     p, ul, ol {
         line-height: 1.8;
@@ -231,6 +236,13 @@
 
     .post-body {
         padding: 0 math.div($spacing-unit, 2);
+    }
+
+    // Wide tables scroll on their own instead of widening the page.
+    .post-body table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
     }
 
     .post-body h1, .post-body h2, .post-body h3, .post-body h4 {

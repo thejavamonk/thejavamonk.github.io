@@ -4,6 +4,7 @@ title:  "Improving mathematical reasoning using multi-agent collaboration"
 date:   2025-02-01 17:48:44 +0530
 categories: project
 featured_image: "/images/math-chat.png"
+image: "/images/math-chat.png"
 ---
 
 A research paper exploring how LLM agent architectures — including Reflection, Reflexion, and Multi-Agent Collaboration — can enhance the mathematical reasoning capabilities of Large Language Models. This work was published as a journal paper — *"A Study on Improving Mathematical Reasoning using Multi-Agent Collaboration"*.

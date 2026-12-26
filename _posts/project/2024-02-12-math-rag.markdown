@@ -4,6 +4,7 @@ title:  "Improving mathematical reasoning in LLMs using RAG"
 date:   2024-02-12 17:48:44 +0530
 categories: project
 featured_image: "/images/rag.png"
+image: "/images/rag.png"
 ---
 
 A research paper studying how Retrieval Augmented Generation (RAG) can enhance the mathematical reasoning capabilities of Large Language Models. This work was published as a conference paper — *"A Study on Improving Mathematical Reasoning using Retrieval Augmented Generation"*.
