@@ -11,9 +11,9 @@ wide: true
 
 Hi, I’m Praveen.
 
-I'm a software developer with over 13 years of experience building web-based, client-server, and distributed applications. I hold a Master's degree in Data Science and Machine Learning, which complements my practical expertise in building intelligent software systems. 
+I'm a Senior Technical Lead with over 13 years of experience building web-based, client-server, and distributed applications. I hold a Master's degree in Data Science and Machine Learning, which complements my practical expertise in building intelligent software systems. 
 
-Currently, I work as a Senior Technical Lead at [Happiest Minds Technologies Pvt Ltd](https://www.happiestminds.com/), where I design and develop scalable backend systems and modern web solutions.
+Currently, I work at [Happiest Minds Technologies Pvt Ltd](https://www.happiestminds.com/), where I design and develop scalable backend systems and modern web solutions.
 
 I specialize in Java and open-source frameworks such as Spring, Micronaut, Netflix DGS (GraphQL), JPA, and Hibernate. On the frontend side, I’m proficient in HTML5, CSS3, JavaScript, Bootstrap, and React, enabling me to deliver full-stack solutions end-to-end.
 
@@ -29,8 +29,8 @@ I also share my projects, experiments, and learnings on my blog.
 
   <h2>Certifications</h2>
   <div class="certifications">
-    <img src="{{ '/images/certifications/oracle-sertified-java-developer.jpg' | relative_url }}" alt="Oracle Certified Java Developer">
-    <img src="{{ '/images/certifications/microsoft-javascript-specialist.png' | relative_url }}" alt="Microsoft JavaScript Specialist">
+    <img src="{{ '/images/certifications/oracle-sertified-java-developer.jpg' | relative_url }}" alt="Oracle Certified Professional, Java SE 7 Programmer">
+    <img src="{{ '/images/certifications/microsoft-javascript-specialist.png' | relative_url }}" alt="Microsoft Specialist, Programming in HTML5 with JavaScript and CSS3">
   </div>
 
   <ul class="intro-links">
