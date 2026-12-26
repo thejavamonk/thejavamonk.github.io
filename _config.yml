@@ -10,8 +10,8 @@ title: thejavamonk's blog
 tagline: Java, distributed systems and AI
 email: thejavamonk@gmail.com
 description:
-  'Software Developer with experience working on Java, JEE applications and other
-  open source frameworks like Spring, Micronaut, Netflix DGS, Hibernate.'
+  'Praveen Kumar is a Senior Technical Lead with over 13 years of experience building
+  distributed systems in Java and Spring, and working on applied AI with RAG and LLM agents.'
 baseurl: '' # the subpath of your site, e.g. /blog
 url: 'https://thejavamonk.github.io' # the base hostname & protocol for your site
 twitter_username: thejavamonk24
@@ -51,8 +51,10 @@ links:
     url: /about
   - title: projects
     url: /projects
+    category: project # posts in this category highlight this menu item
   - title: articles
     url: /articles
+    category: blog
 
 # Files to keep out of the published site
 exclude:

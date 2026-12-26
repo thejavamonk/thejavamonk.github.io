@@ -57,12 +57,12 @@ Multi-agent collaboration improves accuracy by 2% over Reflexion on GSM8K. The i
 | Program-of-Thought | **37.6%** |
 | Multi-Agent Collaboration | **44.7%** |
 
-On the more challenging MATH dataset, multi-agent collaboration improves total accuracy by another 6% over Program-of-Thought, showing consistent performance across all problem categories. The improvement is particularly pronounced in subjects requiring extensive formal numerical calculations (Counting & Probability, Number Theory) and more abstract subjects (Intermediate Algebra, Precalculus).
+On the more challenging MATH dataset, multi-agent collaboration improves total accuracy by another 7 percentage points over Program-of-Thought, showing consistent performance across all problem categories. The improvement is particularly pronounced in subjects requiring extensive formal numerical calculations (Counting & Probability, Number Theory) and more abstract subjects (Intermediate Algebra, Precalculus).
 
 ## Key Findings
 
 - **Tool-augmented agents significantly outperform vanilla prompting** — Using a Python interpreter as a tool provides concrete feedback that helps agents self-correct.
-- **Multi-agent collaboration yields the best results** — 93% on GSM8K and 44.7% on MATH level-5, representing a 6% overall improvement on MATH.
+- **Multi-agent collaboration yields the best results** — 93% on GSM8K and 44.7% on MATH level-5, about 7 percentage points above Program-of-Thought on MATH.
 - **Code execution as feedback is critical** — Agent performance improves significantly when it receives feedback by executing generated code solutions.
 - **Effect varies by problem complexity** — Tool-augmented models show more pronounced improvement on straightforward problems (GSM8K) than on complex mathematical problems (MATH).
 - **Program-of-Thought is particularly effective for numerical subjects** — Accuracy gains are strongest in Counting & Probability, Number Theory, Intermediate Algebra, and Precalculus.

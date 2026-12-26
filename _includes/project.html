@@ -9,7 +9,8 @@
             </div>
         </div>
         <div class="project-content">
-            <h3 class="project-title">{{ project.title }}</h3>
+            {% assign heading = include.heading | default: "h3" %}
+            <{{ heading }} class="project-title">{{ project.title }}</{{ heading }}>
             {% assign summary = project.excerpt | strip_html | normalize_whitespace | split: ". " | first %}
             {% assign last_char = summary | slice: -1 %}
             <p class="project-excerpt">{{ summary }}{% unless last_char == "." %}.{% endunless %}</p>

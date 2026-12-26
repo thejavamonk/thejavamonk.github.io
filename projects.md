@@ -12,7 +12,7 @@ permalink: /projects/
 		</header>
 			<ul class="project-list">
 	          {% for project in site.categories['project'] %} 
-	          {% include project.html %}
+	          {% include project.html heading="h2" %}
 	          {% endfor %}
 	        </ul>
     </div>
