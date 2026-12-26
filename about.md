@@ -3,7 +3,11 @@ layout: page
 title: About
 description: "Praveen Kumar is a Senior Technical Lead with over 13 years of experience in Java, Spring, Micronaut and GraphQL, and a Master's in Data Science and Machine Learning."
 permalink: /about/
+wide: true
 ---
+
+<div class="about">
+<div class="about-bio" markdown="1">
 
 Hi, I’m Praveen.
 
@@ -17,11 +21,20 @@ Beyond professional work, I have a strong passion for Artificial Intelligence an
 
 I also share my projects, experiments, and learnings on my blog. 
 
-For more details about my work and experience, you can check out my [resume](https://github.com/thejavamonk/thejavamonk.github.io/raw/master/resources/PraveenKumar.pdf).
+</div>
 
-## Certifications
+<aside class="about-panel" aria-label="Skills, certifications and resume">
+  <h2>Skills</h2>
+  {% include skills.html %}
 
-<div style="display: flex; gap: 30px; flex-wrap: wrap; margin-top: 30px; align-items: center;">
-  <img src="/images/certifications/oracle-sertified-java-developer.jpg" alt="Oracle Certified Java Developer" style="width: 250px; height: 250px; object-fit: contain; border: 2px solid #e0e0e0; border-radius: 8px; padding: 15px; background: #ffffff; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-  <img src="/images/certifications/microsoft-javascript-specialist.png" alt="Microsoft JavaScript Specialist" style="width: 250px; height: 250px; object-fit: contain; border: 2px solid #e0e0e0; border-radius: 8px; padding: 15px; background: #ffffff; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+  <h2>Certifications</h2>
+  <div class="certifications">
+    <img src="{{ '/images/certifications/oracle-sertified-java-developer.jpg' | relative_url }}" alt="Oracle Certified Java Developer">
+    <img src="{{ '/images/certifications/microsoft-javascript-specialist.png' | relative_url }}" alt="Microsoft JavaScript Specialist">
+  </div>
+
+  <ul class="intro-links">
+    <li><a class="intro-link-primary" href="{{ '/resources/PraveenKumar.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Resume (PDF)</a></li>
+  </ul>
+</aside>
 </div>

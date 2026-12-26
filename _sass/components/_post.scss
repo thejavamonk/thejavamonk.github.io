@@ -159,12 +159,13 @@
     width: 100%;
     max-width: 100%;
     margin: 0 auto;
-    padding: 0 $spacing-unit;
+    padding: 0;
     font-size: 18px;
 
     h1, h2, h3, h4 {
         max-width: 100%;
-        margin: $spacing-unit * 1.5 0 $spacing-unit 0;
+        margin: 32px 0 12px;
+        line-height: 1.25;
         text-align: left;
     }
 
@@ -178,6 +179,26 @@
     }
 }
 
+.post-body table {
+    width: 100%;
+    margin: 16px 0 $spacing-unit;
+    border-collapse: collapse;
+    font-size: 16px;
+
+    th,
+    td {
+        padding: 10px 14px;
+        text-align: left;
+        border-bottom: 1px solid $border-color;
+    }
+
+    th {
+        background: $background-alt;
+        color: $brand-dark;
+        border-bottom: 2px solid $brand-color;
+    }
+}
+
 // Responsive Design
 @include media-query($on-laptop) {
     .post-list {
@@ -188,10 +209,6 @@
     .post h2 {
         font-size: $h4-font-size;
         padding: 0 $spacing-unit 0 $spacing-unit;
-    }
-
-    .post-body {
-        padding: 0 math.div($spacing-unit, 2);
     }
 }
 
@@ -224,10 +241,6 @@
         padding: 0 math.div($spacing-unit, 1.5);
         font-size: 0.85em;
         gap: math.div($spacing-unit, 4);
-    }
-
-    .post-body {
-        padding: 0 math.div($spacing-unit, 2);
     }
 
     // Wide tables scroll on their own instead of widening the page.
