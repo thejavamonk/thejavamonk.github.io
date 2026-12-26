@@ -6,7 +6,7 @@ permalink: /about/
 
 Hi, I’m Praveen.
 
-I'm a software developer with over 13+ years of experience building web-based, client-server, and distributed applications. I hold a Master's degree in Data Science and Machine Learning, which complements my practical expertise in building intelligent software systems. 
+I'm a software developer with over 13 years of experience building web-based, client-server, and distributed applications. I hold a Master's degree in Data Science and Machine Learning, which complements my practical expertise in building intelligent software systems. 
 
 Currently, I work as a Senior Technical Lead at [Happiest Minds Technologies Pvt Ltd](https://www.happiestminds.com/), where I design and develop scalable backend systems and modern web solutions.
 

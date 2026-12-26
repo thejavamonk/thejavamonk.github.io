@@ -63,7 +63,7 @@
 .site-header {
     padding: $spacing-unit 0 math.div($spacing-unit, 2);
     border-bottom: 1px solid $border-color;
-    background: linear-gradient(135deg, rgba(49, 130, 206, 0.03) 0%, rgba(141, 98, 195, 0.03) 100%);
+    background: linear-gradient(135deg, rgba(43, 108, 176, 0.03) 0%, rgba(141, 98, 195, 0.03) 100%);
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
@@ -91,6 +91,10 @@
     p {
         margin-bottom: math.div($spacing-unit, 4);
         color: $text-light;
+    }
+
+    a {
+        text-decoration: underline;
     }
 }
 
@@ -210,7 +214,7 @@
     &:hover {
         background: $brand-color;
         color: white;
-        box-shadow: 0 2px 8px rgba(49, 130, 206, 0.3);
+        box-shadow: 0 2px 8px rgba(43, 108, 176, 0.3);
     }
 }
 
