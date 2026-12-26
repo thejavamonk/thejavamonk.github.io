@@ -51,8 +51,10 @@ links:
     url: /about
   - title: projects
     url: /projects
+    category: project # posts in this category highlight this menu item
   - title: articles
     url: /articles
+    category: blog
 
 # Files to keep out of the published site
 exclude:
