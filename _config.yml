@@ -16,6 +16,7 @@ baseurl: '' # the subpath of your site, e.g. /blog
 url: 'https://thejavamonk.github.io' # the base hostname & protocol for your site
 twitter_username: thejavamonk24
 github_username: thejavamonk
+linkedin_username: thejavamonk
 google_username: thejavamonk
 
 # SEO settings (used by jekyll-seo-tag)
@@ -29,6 +30,7 @@ social:
   links:
     - https://github.com/thejavamonk
     - https://twitter.com/thejavamonk24
+    - https://www.linkedin.com/in/thejavamonk/
     - https://stackoverflow.com/users/2007325/praveen
 
 # Default link-preview image. Override it with `image:` in a page's front matter.
