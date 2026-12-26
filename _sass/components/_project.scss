@@ -138,7 +138,10 @@
 }
 
 .project-excerpt {
-    display: none;
+    margin: 0 0 math.div($spacing-unit, 2);
+    font-size: 0.95rem;
+    line-height: $base-line-height;
+    color: $text-light;
 }
 
 .project-meta {
