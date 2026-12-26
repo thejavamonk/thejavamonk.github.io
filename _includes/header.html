@@ -10,7 +10,9 @@
 </nav>
 
 <header class="site-header gradient-bar">
-  <h1 class="site-title mega ">
+  {% comment %} The site name is the main heading on the home page only. {% endcomment %}
+  {% if page.url == '/' %}{% assign title_tag = 'h1' %}{% else %}{% assign title_tag = 'p' %}{% endif %}
+  <{{ title_tag }} class="site-title mega">
     <a href="{{ site.baseurl }}/">@thejavamonk</a>
-  </h1>
+  </{{ title_tag }}>
 </header>

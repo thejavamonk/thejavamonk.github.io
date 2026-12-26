@@ -52,6 +52,11 @@ links:
   - title: articles
     url: /articles
 
+# Files to keep out of the published site
+exclude:
+  - README.md
+  - default.gitignore
+
 # Build settings
 markdown: kramdown
 highlighter: rouge

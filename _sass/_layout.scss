@@ -43,6 +43,11 @@
     }
 }
 
+.site-title {
+    margin-bottom: math.div($spacing-unit, 1.5);
+    text-align: center;
+}
+
 .site-title a {
     color: $brand-dark;
     font-weight: 700;
@@ -149,7 +154,7 @@
         }
     }
     
-    h1 {
+    .section-title {
         text-align: left;
         font-size: $h2-font-size;
         font-weight: 700;
