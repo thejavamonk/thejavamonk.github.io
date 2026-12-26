@@ -7,6 +7,7 @@
 
 # Site settings
 title: thejavamonk's blog
+tagline: Java, distributed systems and AI
 email: thejavamonk@gmail.com
 description:
   'Software Developer with experience working on Java, JEE applications and other
@@ -16,6 +17,30 @@ url: 'https://thejavamonk.github.io' # the base hostname & protocol for your sit
 twitter_username: thejavamonk24
 github_username: thejavamonk
 google_username: thejavamonk
+
+# SEO settings (used by jekyll-seo-tag)
+author:
+  name: Praveen Kumar
+  twitter: thejavamonk24
+twitter:
+  username: thejavamonk24
+social:
+  name: Praveen Kumar
+  links:
+    - https://github.com/thejavamonk
+    - https://twitter.com/thejavamonk24
+    - https://stackoverflow.com/users/2007325/praveen
+
+# Default link-preview image. Override it with `image:` in a page's front matter.
+defaults:
+  - scope:
+      path: ''
+    values:
+      image:
+        path: /images/og-default.png
+        width: 1200
+        height: 630
+        alt: '@thejavamonk - Java, distributed systems and AI'
 
 permalink: /:categories/:title
 
@@ -35,6 +60,8 @@ highlighter: rouge
 plugins:
   - jekyll-feed
   - jekyll-paginate-v2
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 pagination:
   enabled: true
