@@ -151,7 +151,7 @@ git reset --hard origin/main
 **Save and restore changes**
 {% highlight bash %}
 git stash                    # Stash changes
-git stash save "message"     # Stash with message
+git stash push -m "message"  # Stash with message
 git stash -u                 # Include untracked files
 git stash list               # List all stashes
 git stash show               # Show latest stash
