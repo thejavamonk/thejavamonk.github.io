@@ -2,17 +2,12 @@
 @use "../tokens" as *;
 
 .post-list {
+    margin: 0;
     list-style: none;
     display: grid;
     grid-template-columns: 1fr;
     gap: 8px;
     padding: 0;
-
-    &::after {
-        content: "";
-        display: table;
-        clear: both;
-    }
 }
 
 .post-list-home {
@@ -136,12 +131,13 @@
 // Single post page styles
 .post-header {
     text-align: left;
-    padding: $spacing-unit 0;
+    padding: 16px 0;
     border-bottom: 2px solid $border-color;
     margin-bottom: $spacing-unit;
 
     h1 {
         font-size: $post-title-font-size;
+        line-height: 1.2;
         text-align: left;
         margin: 0;
     }
@@ -203,10 +199,6 @@
     .post-list {
         grid-template-columns: 1fr;
         gap: $spacing-unit * 1.2;
-    }
-
-    .post-header {
-        padding: $spacing-unit 0;
     }
 
     .post h2 {

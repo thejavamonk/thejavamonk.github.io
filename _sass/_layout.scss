@@ -1,70 +1,65 @@
 @use "sass:math";
 @use "tokens" as *;
 
-.site-nav {
-    text-align: center;
-    padding: math.div($spacing-unit, 2) 0;
-    
-    ul {
-        margin: 0;
-        list-style: none;
-        display: flex;
-        align-items: center;
+// Site header: name on the left, menu on the right
+.site-header {
+    padding: 14px 0 18px; // the extra 4px clears the colour bar
+    background: $background-alt;
+}
+
+.site-header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px $spacing-unit;
+
+    // The wrapper's clearfix would count as a flex item.
+    &::after {
+        display: none;
+    }
+
+    @include media-query($on-palm) {
         justify-content: center;
-        flex-wrap: wrap;
-        gap: $spacing-unit * 1.5;
-    }
-    
-    li {
-        display: inline-block;
-        font-size: 1.4em;
-        font-weight: 600;
-    }
-    
-    a {
-        color: $text-color;
-        position: relative;
-        padding-bottom: 6px;
-        
-        &::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 0;
-            height: 3px;
-            background-color: $brand-color;
-            transition: width 0.3s ease;
-        }
-        
-        &:hover::after {
-            width: 100%;
-        }
     }
 }
 
 .site-title {
-    margin-bottom: math.div($spacing-unit, 1.5);
-    text-align: center;
-}
-
-.site-title a {
     color: $brand-dark;
-    font-weight: 700;
     font-size: $site-title-font-size;
-    transition: color 0.3s ease;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
 
     &:hover {
-        text-decoration: none;
         color: $brand-color;
+        border-bottom-color: transparent;
     }
 }
 
-.site-header {
-    padding: $spacing-unit 0 math.div($spacing-unit, 2);
-    border-bottom: 1px solid $border-color;
-    background: linear-gradient(135deg, rgba(43, 108, 176, 0.03) 0%, rgba(141, 98, 195, 0.03) 100%);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+.site-nav {
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px $spacing-unit;
+        margin: 0;
+        list-style: none;
+    }
+
+    li {
+        font-size: 1.125rem;
+        font-weight: 600;
+    }
+
+    a {
+        display: inline-block;
+        padding: 4px 0;
+        color: $text-color;
+
+        &:hover {
+            color: $brand-dark;
+        }
+    }
 }
 
 .site-footer {
@@ -148,6 +143,94 @@
     padding-bottom: 0;
 }
 
+// Home page introduction
+.intro-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: $spacing-unit * 2;
+    align-items: center;
+    padding: $spacing-unit;
+    background: $background-alt;
+    border: 1px solid $border-color;
+    border-radius: 12px;
+
+    @include media-query($on-laptop) {
+        grid-template-columns: 1fr;
+        gap: $spacing-unit;
+        padding: 16px;
+    }
+}
+
+.intro-skills {
+    margin: 0;
+    padding-left: $spacing-unit;
+    border-left: 3px solid $brand-color;
+
+    dt {
+        font-weight: 600;
+        color: $brand-dark;
+    }
+
+    dd {
+        margin-bottom: math.div($spacing-unit, 2);
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    @include media-query($on-laptop) {
+        padding-left: 16px;
+    }
+}
+
+.intro {
+    .intro-title {
+        margin-bottom: math.div($spacing-unit, 2);
+        font-size: $post-h2-font-size;
+        line-height: 1.2;
+        text-align: left;
+    }
+
+    .intro-text {
+        margin-bottom: 16px;
+        font-size: 17px;
+    }
+}
+
+.intro-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: math.div($spacing-unit, 2);
+    margin: 0;
+    list-style: none;
+
+    a {
+        display: inline-block;
+        padding: 8px 16px;
+        color: $brand-dark;
+        border: 1px solid $brand-color;
+        border-radius: 4px;
+        font-weight: 500;
+
+        background: white;
+
+        &:hover {
+            background: $brand-light;
+        }
+    }
+
+    .intro-link-primary {
+        background: $brand-color;
+        color: white;
+
+        &:hover {
+            background: $brand-dark;
+            color: white;
+        }
+    }
+}
+
 // Home page section headings
 .home {
     .site-section {
@@ -160,11 +243,12 @@
     
     .section-title {
         text-align: left;
-        font-size: $h2-font-size;
+        font-size: $h3-font-size;
+        line-height: 1.2;
         font-weight: 700;
         color: $text-color;
-        margin-bottom: $spacing-unit;
-        padding-bottom: math.div($spacing-unit, 2);
+        margin-bottom: 16px;
+        padding-bottom: 6px;
         border-bottom: 3px solid $brand-color;
         display: inline-block;
         letter-spacing: -0.5px;
@@ -238,15 +322,6 @@
 
 // Responsive Design
 @include media-query($on-laptop) {
-    .site-header {
-        padding: $spacing-unit 0 math.div($spacing-unit, 1.5);
-    }
-
-    .site-nav li {
-        font-size: 0.95em;
-        margin: 0 math.div($spacing-unit, 2);
-    }
-
     .site-footer {
         padding: math.div($spacing-unit, 2) 0;
     }
@@ -263,24 +338,6 @@
 }
 
 @include media-query($on-palm) {
-    .site-header {
-        padding: $spacing-unit * 0.75 0 $spacing-unit * 0.5;
-    }
-
-    .site-nav {
-        padding: math.div($spacing-unit, 3) 0;
-    }
-
-    .site-nav ul {
-        gap: math.div($spacing-unit, 2);
-        flex-wrap: wrap;
-    }
-
-    .site-nav li {
-        font-size: 0.9em;
-        margin: 0 math.div($spacing-unit, 3);
-    }
-
     .site-section {
         padding-top: math.div($spacing-unit, 3);
     }

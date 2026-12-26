@@ -96,11 +96,6 @@ h1, h2, h3, h4, h5, h6 {
     margin-bottom: math.div($spacing-unit, 1.5);
 }
 
-.mega {
-    font-size: $mega-font-size;
-    font-weight: 700;
-    letter-spacing: -1px;
-}
 h1, .h1 { font-size: $h1-font-size; }
 h2, .h2 { font-size: $h2-font-size; }
 h3, .h3 { font-size: $h3-font-size; }
@@ -214,6 +209,13 @@ pre {
         padding-right: math.div($spacing-unit, 2);
         padding-left: math.div($spacing-unit, 2);
     }
+}
+
+
+// Nested wrappers don't add their side padding twice.
+.wrapper .wrapper {
+    padding-right: 0;
+    padding-left: 0;
 }
 
 
