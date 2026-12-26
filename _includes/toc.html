@@ -1,0 +1,15 @@
+{%- comment -%} Lists the h2 headings of the page. Enable with `toc: true` in front matter. {%- endcomment -%}
+{%- assign toc_parts = include.html | split: '<h2 id="' -%}
+{%- if toc_parts.size > 2 -%}
+<nav class="toc" aria-labelledby="toc-title">
+  <p class="toc-title" id="toc-title">On this page</p>
+  <ul>
+    {%- for part in toc_parts offset:1 %}
+    {%- assign heading = part | split: '</h2>' | first %}
+    {%- assign id = heading | split: '"' | first %}
+    {%- assign prefix = id | append: '">' %}
+    <li><a href="#{{ id }}">{{ heading | remove_first: prefix | strip_html | strip }}</a></li>
+    {%- endfor %}
+  </ul>
+</nav>
+{%- endif -%}

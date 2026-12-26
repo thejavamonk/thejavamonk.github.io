@@ -2,6 +2,7 @@
 layout: page
 title: List of Articles
 permalink: /articles/
+wide: true
 pagination:
   enabled: true
   collection: posts

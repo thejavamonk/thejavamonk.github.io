@@ -4,6 +4,7 @@ title:  "Git Cheat Sheet - Essential Commands for Developers"
 date:   2016-05-09
 categories: blog
 tags: git
+toc: true
 ---
 
 A comprehensive guide to the most commonly used Git commands that every developer should know. This cheat sheet covers everything from basic operations to advanced workflows.
