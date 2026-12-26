@@ -204,7 +204,7 @@ wc -l file.txt           # Count lines only
 sort file.txt            # Sort lines alphabetically
 sort -n file.txt         # Sort numerically
 sort -r file.txt         # Reverse sort
-uniq file.txt            # Remove duplicate lines
+sort file.txt | uniq     # Remove duplicate lines (uniq alone only drops adjacent ones)
 cut -d',' -f1 file.csv   # Extract first column from CSV
 awk '{print $1}' file    # Print first column
 sed 's/old/new/g' file   # Replace text
@@ -304,7 +304,7 @@ ldd binary               # Show shared library dependencies
 jps                      # List Java processes
 jstat -gc PID            # Java GC statistics
 jstack PID               # Thread dump
-jmap -heap PID           # Heap dump
+jmap -dump:live,format=b,file=heap.hprof PID  # Heap dump
 {% endhighlight %}
 
 **For Docker users**
