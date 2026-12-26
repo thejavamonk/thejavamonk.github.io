@@ -83,6 +83,7 @@
         transition: all 0.3s ease;
 
         &:hover {
+            color: white; // .post a:hover would turn it dark blue
             border: none;
             box-shadow: 0 4px 12px rgba(43, 108, 176, 0.4);
             transform: translateX(4px);
